@@ -1,0 +1,45 @@
+package Statements;
+
+import java.util.Scanner;
+
+public class Schorloship {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter your name");
+		String name=sc.nextLine();
+		System.out.println("Enter father name");
+		String fathername=sc.nextLine();
+		System.out.println("Enter mother name");
+		String mothername=sc.nextLine();
+		System.out.println("Enter surname name");
+		String surname=sc.nextLine();
+		System.out.println("enter you age");
+		int age=sc.nextInt();
+		if(age>=12 && age<=18) {
+			System.out.println("you are eligible ");
+			System.out.println("enter annual income");
+			double income=sc.nextDouble();
+			if(income>=200000.00 && income<=500000.00) {
+				System.out.println("your are eligible for scholrship");
+				System.out.println("enter marks");
+				int marks=sc.nextInt();
+				if(marks>=75) {
+					System.out.println("we are satisfied with marks");
+					}
+				}
+			else {
+					System.out.println("we are not satisfied");
+				}
+
+				}
+		else {
+			System.out.println("out of bound");
+		}
+
+		sc.close();
+		
+		
+		}
+
+}
